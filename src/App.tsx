@@ -3,9 +3,12 @@ import List from "./components/List.tsx";
 
 function App(){
     const list = ["Black", "White", "Red", "Blue"]
+    const handleSelect = (element:string) => {
+        console.log("element is ", element)
+    }
     return <Card>
         <CardBody title="My Title" text="Card Content" />
-        <List data={list}/>
+        <List data={list} onSelect={ handleSelect }/>
     </Card>;
 
 
